@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Hanzel Wilbert</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="site-navbar">
+    <a class="brand" href="index.html">Hanzel.</a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="portfolio.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="about-hero">
+    <div class="about-hero-inner">
+        <div class="about-intro">
+            <div class="avatar-ring">
+                <div class="avatar-inner">HW</div>
+            </div>
+            <div class="about-text-block">
+                <p class="about-label">About me</p>
+                <h1 class="h1-font auto-hover">Hanzel Wilbert Edyson</h1>
+                <p class="about-tagline hover-paragraph">
+                    My technical specialties are HTML, CSS (Bootstrap, Tailwind), JavaScript (Node.js, React), Static
+                    Site Generators — and I love sharing knowledge, coaching, leading a team, and managing a practice.
+                </p>
+                <div class="about-actions">
+                    <a href="portfolio.html"><button class="btn-about-primary">View Projects</button></a>
+                    <a href="contact.html"><button class="btn-about-outline">Contact Me</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TECH TICKER -->
+<div class="logos">
+    <div class="logo_items">
+        <img src="images/sql.png" alt="SQL">
+        <img src="images/php.png" alt="PHP">
+        <img src="images/laravel.png" alt="Laravel">
+        <img src="images/node.png" alt="Node.js">
+        <img src="images/git.png" alt="Git">
+        <img src="images/bootstrap.png" alt="Bootstrap">
+        <img src="images/java.png" alt="Java">
+        <img src="images/swift.png" alt="Swift">
+        <img src="images/phython.png" alt="Python">
+        <img src="images/blender.png" alt="Blender">
+        <img src="images/css.png" alt="CSS">
+        <img src="images/lua.png" alt="Lua">
+        <img src="images/html.png" alt="HTML">
+        <img src="images/npm.png" alt="NPM">
+        <img src="images/linux.png" alt="Linux">
+        <img src="images/figma.png" alt="Figma">
+        <img src="images/jupyter.png" alt="Jupyter">
+        <img src="images/ruby.png" alt="Ruby">
+        <img src="images/dock.png" alt="Docker">
+        <img src="images/apache.png" alt="Apache">
+        <img src="images/code.png" alt="VS Code">
+        <img src="images/angular.png" alt="Angular">
+        <img src="images/react.png" alt="React">
+        <img src="images/go.png" alt="Go">
+        <img src="images/tensor.png" alt="TensorFlow">
+    </div>
+    <div class="logo_items" aria-hidden="true">
+        <img src="images/sql.png" alt="">
+        <img src="images/php.png" alt="">
+        <img src="images/laravel.png" alt="">
+        <img src="images/node.png" alt="">
+        <img src="images/git.png" alt="">
+        <img src="images/bootstrap.png" alt="">
+        <img src="images/java.png" alt="">
+        <img src="images/swift.png" alt="">
+        <img src="images/phython.png" alt="">
+        <img src="images/blender.png" alt="">
+        <img src="images/css.png" alt="">
+        <img src="images/lua.png" alt="">
+        <img src="images/html.png" alt="">
+        <img src="images/npm.png" alt="">
+        <img src="images/linux.png" alt="">
+        <img src="images/figma.png" alt="">
+        <img src="images/jupyter.png" alt="">
+        <img src="images/ruby.png" alt="">
+        <img src="images/dock.png" alt="">
+        <img src="images/apache.png" alt="">
+        <img src="images/code.png" alt="">
+        <img src="images/angular.png" alt="">
+        <img src="images/react.png" alt="">
+        <img src="images/go.png" alt="">
+        <img src="images/tensor.png" alt="">
+    </div>
+</div>
+
+<script>
+function toggleMenu() {
+    const nav = document.getElementById('mobileNav');
+    const icon = document.getElementById('menuBtn').querySelector('i');
+    nav.classList.toggle('open');
+    icon.className = nav.classList.contains('open') ? 'fas fa-times' : 'fas fa-bars';
+}
+</script>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
